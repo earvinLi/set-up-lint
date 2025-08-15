@@ -26,7 +26,7 @@ const eslintConfig = defineConfig([
     },
     settings: {
       tailwindcss: {
-        config: `${__dirname}/app/(routes)/[locale]/global.css`,
+        config: `${__dirname}/app/global.css`,
       },
     },
   },
